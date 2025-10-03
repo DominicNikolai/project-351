@@ -10,7 +10,6 @@ body {
   display: grid;
   place-items: center;
   margin-bottom: 10svh;
-
   --filter: drop-shadow(0 0 10px #000);
 
   view-timeline-name: --img-timeline;
